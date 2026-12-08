@@ -2,6 +2,7 @@
 + Brandon Langehennig
 + Game Night
 + Made a game with rules and a scoreboard keeping track of two players scores, using next.js and react
++ Reviewer: Zackary Santos
 + Peer Reviewer: The code works fine and everything, but it seems there is little to no styling for the page
 + Review: 
 
