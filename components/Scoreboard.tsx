@@ -59,13 +59,17 @@ const Scoreboard = () => {
         }, []);
     return (
         <div>
+            <div className="flex gap-6 justify-center m-10 ">
             <p>Player 1: {scoreOne}</p>
             <p>State Score: {stateScoreOne}</p>
             <p>Player 2: {scoreTwo}</p>
             <p>State Score: {stateScoreTwo}</p>
-            <button onClick={handleClickOne} >Player One</button>
-            <button onClick={handleClickTwo}>Player Two</button>
-            <button onClick={handleReset}>Reset</button>
+            </div>
+            <div className="flex gap-6 justify-center">
+            <button className="border-4 border-orange-400" onClick={handleClickOne} >Player One</button>
+            <button className="border-4 border-orange-400" onClick={handleClickTwo}>Player Two</button>
+            <button className="border-4 border-orange-400" onClick={handleReset}>Reset</button>
+            </div>
         </div>
     )
 }

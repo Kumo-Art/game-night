@@ -8,7 +8,7 @@ export default function Home() {
   return (
     <main>
       <Header />
-      <Link href="/rules">Rules</Link>
+      <Link className="flex justify-center text-4xl text-orange-400" href="/rules">Rules</Link>
       <Scoreboard />
 
     </main>
